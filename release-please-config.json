@@ -5,6 +5,7 @@
     ".": {
       "release-type": "simple",
       "package-name": "chrome-merge-windows",
+      "bump-minor-pre-major": true,
       "extra-files": [
         { "type": "json", "path": "extension/manifest.json", "jsonpath": "$.version" }
       ]
